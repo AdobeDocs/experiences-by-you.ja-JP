@@ -5,7 +5,7 @@ feature-set: Analytics
 feature: Segmentation
 role: User
 level: Experienced
-last-substantial-update: 2023-07-21T00:00:00Z
+last-substantial-update: 2023-07-21
 jira: KT-13476
 thumbnail: KT-13476.jpeg
 exl-id: 369c526d-8664-4771-81b6-24c9f50bc37e
@@ -13,9 +13,7 @@ source-git-commit: 058d26bd99ab060df3633fb32f1232f534881ca4
 workflow-type: tm+mt
 source-wordcount: '1998'
 ht-degree: 0%
-
 ---
-
 # カスタマージャーニーセグメントの構築：第2部
 
 パート 2では、購買体験とリテンション体験を構築して、購買ジャーニーを把握し、コンテンツをパーソナライズするためのインテントセグメントを構築する方法を説明します。 「今すぐ予約」クリックやログインなどのシグナルを使用して、効果的な分析とターゲットマーケティングのために購入や維持の意図を特定します。
